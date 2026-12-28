@@ -1,0 +1,2 @@
+model,accuracy,macro_f1
+hmm_no_transitions,0.7824933687002652,0.6996292435919209
