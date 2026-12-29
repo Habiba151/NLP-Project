@@ -1,0 +1,3 @@
+width,heads,dropout,learning_rate,epoch,validation_macro_f1
+32,2,0.1,0.003,5,0.6926473491639445
+32,4,0.1,0.005,5,0.7003761416403674
